@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://durham.appdevelopers.vip/sitemap.xml
